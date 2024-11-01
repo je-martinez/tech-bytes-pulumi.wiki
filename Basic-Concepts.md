@@ -1,6 +1,6 @@
 ## Stacks 📪
 
-Every Pulumi program is deployed to a stack. A stack is an isolated, independently [configurable](https://www.pulumi.com/docs/concepts/config/) instance of a Pulumi program. Stacks are commonly used to denote different phases of development (such as development, staging, and production) or feature branches (such as feature-x-dev).
+Every Pulumi program is deployed to a stack. A stack is an isolated, independently [configurable](https://www.pulumi.com/docs/concepts/config/) instance of a Pulumi program. Stacks are commonly used to denote different phases of development (such as development, staging, and production) or feature branches (such as feature-x-dev). [Read more here.](https://www.pulumi.com/docs/iac/concepts/stacks/)
 
 ## Resource providers 📦
 
