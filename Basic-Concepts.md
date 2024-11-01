@@ -4,3 +4,10 @@ A [resource provider](https://www.pulumi.com/docs/iac/concepts/resources/provide
 
 - All resources in Pulumi accept values that describe the way the resource behaves. We call these values [inputs](https://www.pulumi.com/docs/iac/concepts/inputs-outputs/).
 - All resource constructors accept an options argument that provide the following [resource options](https://www.pulumi.com/docs/iac/concepts/options/#resource-options).
+
+## State & Backend ⚙️
+
+Pulumi stores metadata about your infrastructure so that it can manage your cloud resources. This metadata is called state. Each [stack](https://www.pulumi.com/docs/concepts/stack/) has its own state, and state is how Pulumi knows when and how to create, read, delete, or update cloud resources.
+
+Pulumi stores state in a backend of your choosing. [Read more here](https://www.pulumi.com/docs/iac/concepts/state-and-backends/)
+
