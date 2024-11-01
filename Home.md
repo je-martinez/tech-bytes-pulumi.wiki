@@ -6,6 +6,6 @@ Welcome to the **Pulumi 101** project! This GitHub Wiki serves as your one-stop 
 
 **Pulumi 101** is designed to help you:
 - Understand what Pulumi is and how it fits into cloud infrastructure
-- Set up Pulumi with various cloud providers (AWS, Azure, GCP, and more)
+- Set up Pulumi with various cloud providers (Digital Ocean)
 - Get hands-on experience with practical examples and best practices
 - Explore advanced Pulumi concepts like custom providers and automation
