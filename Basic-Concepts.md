@@ -13,13 +13,15 @@ Pulumi stores state in a backend of your choosing. [Read more here](https://www.
 
 ## Configs & Secrets 👁️
 
-Pulumi offers a configuration system for managing such differences. Instead of hard-coding the differences, you can store and retrieve configuration values using a combination of the [CLI](https://www.pulumi.com/docs/cli/) and the programming model.
+Pulumi offers a configuration system for managing such differences. Instead of hard-coding the differences, you can store and retrieve configuration values using a combination of the [CLI](https://www.pulumi.com/docs/cli/) and the programming model. 
+[Read more here.](https://www.pulumi.com/docs/iac/concepts/config/)
 
 ```bash
 pulumi config set aws:region us-west-2
 ```
 
-To encrypt a configuration setting before runtime, use the [pulumi config set](https://www.pulumi.com/docs/concepts/config#configuration) CLI command with a [--secret](https://www.pulumi.com/docs/iac/concepts/secrets/#secrets) flag.
+To encrypt a configuration setting before runtime, use the [pulumi config set](https://www.pulumi.com/docs/concepts/config#configuration) CLI command with a [--secret](https://www.pulumi.com/docs/iac/concepts/secrets/#secrets) flag. [Read more here.](https://www.pulumi.com/docs/iac/concepts/secrets/)
+
 
 ```bash
 pulumi config set --secret dbPassword S3cr37
