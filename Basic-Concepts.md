@@ -1,0 +1,6 @@
+## Resource providers 📦
+
+A [resource provider](https://www.pulumi.com/docs/iac/concepts/resources/providers/?utm_campaign=NA-Performance-Max_Oct15-test&utm_term=&utm_medium=cpc&utm_source=google&hsa_grp=&hsa_cam=21806975928&hsa_mt=&hsa_net=adwords&hsa_ver=3&hsa_acc=1926559913&hsa_ad=&hsa_src=x&hsa_tgt=&hsa_kw=&gad_source=1&gclid=EAIaIQobChMI4Y6AiJm6iQMV5LZaBR2pUgl9EAAYASAAEgIzYfD_BwE#resource-providers) handles communications with a cloud service to create, read, update, and delete the resources you define in your Pulumi programs. Pulumi passes your code to a language host such as Node.js, waits to be notified of resource registrations, assembles a model of your desired state, and calls on the resource provider to produce that state. The resource provider translates those requests into API calls to the cloud service.
+
+- All resources in Pulumi accept values that describe the way the resource behaves. We call these values [inputs](https://www.pulumi.com/docs/iac/concepts/inputs-outputs/).
+- All resource constructors accept an options argument that provide the following [resource options](https://www.pulumi.com/docs/iac/concepts/options/#resource-options).
